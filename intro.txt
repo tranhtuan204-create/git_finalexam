@@ -1,0 +1,6 @@
+<<<<<<< HEAD
+Hello, this is Trương Anh Tuấn
+=======
+Xin chào, tôi là Trương Anh Tuấn
+>>>>>>> feature-update
+Conflict resolved on 07/10/2025
